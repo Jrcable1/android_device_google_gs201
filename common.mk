@@ -329,7 +329,7 @@ PRODUCT_COPY_FILES += \
 
 # GMS
 ifeq ($(WITH_GMS),true)
-GMS_MAKEFILE=gms_minimal.mk
+GMS_MAKEFILE=gms_full_tablet_wifionly.mk
 endif
 
 # GNSS
