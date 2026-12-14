@@ -9,7 +9,7 @@
 PRODUCT_USE_SCUDO := true
 
 # Ship Google Camera
-$(call inherit-product, vendor/google/camera/config.mk)
+$(call inherit-product-if-exists, vendor/google/camera/config.mk)
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.ipsec_tunnel_migration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.ipsec_tunnel_migration.xml
